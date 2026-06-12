@@ -1,0 +1,33 @@
+{
+  "candidateId": "91d3d1f2-1630-41cd-bb82-17e0866ee32d",
+  "projectId": "ds-cortex-design-system-v1-design-system",
+  "runId": "488ac25f-bd1f-438a-aed0-925f9d303d76",
+  "conversationId": "abd6c31e-33e2-43e4-86ca-44142ebbddb8",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, context/source-context.md after a successful run.",
+    "detectedAt": 1781261320294
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 4760,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3119,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9351,
+      "copied": true
+    }
+  ]
+}

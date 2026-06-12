@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "cortex-design-system-v1-design-system-mqat9j6p",
+  "title": "Cortex design system v1 Design System",
+  "version": "0.1.0",
+  "description": "Cortex design system v1 is a reusable Open Design design-system package for web product surfaces. It provides canonical rules, CSS tokens, focused review previews, and an applied app UI kit for future Cortex-flavored pro",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
